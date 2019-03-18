@@ -1,0 +1,1 @@
+This is an automation tool to allow deployment team to generate binary files with certain configuration parameters set and in MAC ID range. It's designed to focus on embedded projects. 
